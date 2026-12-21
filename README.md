@@ -2,7 +2,7 @@
 
 MVP da sprint Qualidade de Software, Segurança e Sistemas Inteligentes, da pós-graduação em Engenharia de Software da PUC-Rio.
 
-Um modelo de machine learning prevê se um pedido de empréstimo é de bom ou mau pagador. Ele usa 8 dados do cliente: saldo em conta, poupança, valor, prazo, peso da parcela na renda, idade, créditos existentes e dependentes. O modelo é treinado em um notebook no Google Colab e usado por uma aplicação web com API em Flask e tela em HTML, CSS e JavaScript.
+Um modelo de machine learning prevê se o cliente que pede um empréstimo é bom ou mau pagador. Ele usa 8 dados do cliente: saldo em conta, poupança, valor, prazo, peso da parcela na renda, idade, créditos existentes e dependentes. O modelo é treinado em um notebook no Google Colab e usado por uma aplicação web com API em Flask e tela em HTML, CSS e JavaScript.
 
 - Dataset: [Statlog German Credit Data (UCI)](https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data), com 1.000 clientes
 - Modelo escolhido: KNN com 21 vizinhos e dados padronizados
