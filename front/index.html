@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Análise de crédito</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Análise de crédito</h1>
+    <p>Descubra se um cliente é bom ou mau pagador.</p>
+  </header>
+
+  <main>
+    <form id="form-cliente" novalidate>
+      <label>Saldo da conta corrente
+        <select id="conta_corrente" required>
+          <option value="0">Não tem conta</option>
+          <option value="1">Negativo</option>
+          <option value="2">Até 200</option>
+          <option value="3">Acima de 200</option>
+        </select>
+      </label>
+      <label>Saldo da poupança
+        <select id="poupanca" required>
+          <option value="0">Não tem</option>
+          <option value="1">Até 100</option>
+          <option value="2">De 100 a 500</option>
+          <option value="3">De 500 a 1000</option>
+          <option value="4">Acima de 1000</option>
+        </select>
+      </label>
+      <label>Valor do empréstimo
+        <input type="number" id="valor_credito" min="100" max="50000" step="1" required placeholder="ex.: 2000">
+        <small class="dica">De 100 a 50.000</small>
+      </label>
+      <label>Prazo (meses)
+        <input type="number" id="duracao_meses" min="1" max="120" step="1" required placeholder="ex.: 12">
+        <small class="dica">De 1 a 120 meses</small>
+      </label>
+      <label>Peso da parcela na renda
+        <select id="parcela_renda" required>
+          <option value="1">1 (pouco)</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4 (muito)</option>
+        </select>
+      </label>
+      <label>Idade
+        <input type="number" id="idade" min="18" max="100" step="1" required placeholder="ex.: 35">
+        <small class="dica">De 18 a 100 anos</small>
+      </label>
+      <label>Créditos que já tem no banco
+        <input type="number" id="creditos_existentes" min="0" max="10" step="1" required value="1">
+        <small class="dica">De 0 a 10</small>
+      </label>
+      <label>Dependentes
+        <input type="number" id="dependentes" min="0" max="10" step="1" required value="1">
+        <small class="dica">De 0 a 10</small>
+      </label>
+
+      <div class="botoes">
+        <button type="submit">Analisar crédito</button>
+        <button type="button" id="exemplo-bom" class="secundario">Exemplo: bom pagador</button>
+        <button type="button" id="exemplo-risco" class="secundario">Exemplo: mau pagador</button>
+      </div>
+    </form>
+
+    <section id="resultado" class="oculto" aria-live="polite"></section>
+
+    <section>
+      <h2>Análises desta sessão</h2>
+      <table id="historico">
+        <thead>
+          <tr><th>Valor</th><th>Prazo</th><th>Idade</th><th>Resultado</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
