@@ -36,7 +36,7 @@ cd api
 pytest -v
 ```
 
-O teste `tests/test_modelo.py` carrega o modelo salvo, mede a acurácia nos dados de teste e falha se ela ficar abaixo de 72%. Um modelo que chutasse sempre "bom pagador" já acertaria 70%, então abaixo de 72% o modelo não tem utilidade.
+O teste `tests/test_modelo.py` carrega o modelo salvo, mede a acurácia nos dados de teste e falha se ela ficar abaixo de 72%. Um modelo que chutasse sempre "bom pagador" já acertaria 70%.
 
 ## Segurança
 
